@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<!-- saved from url=(0085)file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#portfolio -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>French Catherine | Professional Portfolio</title>
+    <script src="./French Catherine _ Professional Portfolio_files/saved_resource"></script><style type="text/css" id="operaUserStyle"></style>
+    <link href="./French Catherine _ Professional Portfolio_files/all.min.css" rel="stylesheet">
+    <link href="./French Catherine _ Professional Portfolio_files/css2" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #C678DD;
+            --secondary: #FF6B9D;
+            --accent: #E39EC6;
+            --dark: #0F0F0F;
+            --light: #F9F7FE;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: white;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(199, 120, 221, 0.2), 0 10px 10px -5px rgba(199, 120, 221, 0.1);
+        }
+        
+        .filter-btn.active {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .multimedia-item {
+            transition: all 0.3s ease;
+        }
+        
+        .multimedia-item.hidden {
+            display: none;
+        }
+        
+        .skill-box {
+            background: rgba(30, 30, 30, 0.8);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 6px -1px rgba(199, 120, 221, 0.1), 0 2px 4px -1px rgba(199, 120, 221, 0.06);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 10;
+            border: 1px solid rgba(199, 120, 221, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        .skill-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(199, 120, 221, 0.2), 0 10px 10px -5px rgba(199, 120, 221, 0.1);
+            border: 1px solid rgba(199, 120, 221, 0.3);
+        }
+        
+        .skill-percentage {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .skill-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            font-size: 1.5rem;
+        }
+        
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .video-container video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .play-button:hover {
+            background: white;
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        
+        @keyframes float-reverse {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(-5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        
+        @keyframes float-slow {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(3deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        
+        .floating {
+            animation: float 5s ease-in-out infinite;
+        }
+        
+        .floating-reverse {
+            animation: float-reverse 7s ease-in-out infinite;
+        }
+        
+        .floating-slow {
+            animation: float-slow 9s ease-in-out infinite;
+        }
+        
+        .background-element {
+            position: absolute;
+            z-index: 1;
+            opacity: 0.15;
+        }
+        
+        .butterfly {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #C678DD, #E39EC6);
+            clip-path: path('M40,5 C50,10 55,25 50,40 C60,35 70,40 65,50 C75,45 80,55 70,60 C80,65 75,75 65,75 C70,85 60,90 50,85 C40,90 30,85 35,75 C25,75 20,65 30,60 C20,55 25,45 35,50 C30,40 40,35 50,40 C45,25 50,10 40,5 Z');
+        }
+        
+        .flower {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #FF6B9D, #FF9DB9);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+        }
+        
+        .abstract-shape {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #C678DD, #E39EC6);
+            clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+        }
+        
+        .abstract-shape-2 {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #FF6B9D, #FF9DB9);
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        
+        .section-bg {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .content-wrapper {
+            position: relative;
+            z-index: 10;
+        }
+        
+        .dark-section {
+            background-color: rgba(15, 15, 15, 0.9);
+        }
+        
+        .darker-section {
+            background-color: rgba(10, 10, 10, 0.9);
+        }
+        
+        .portfolio-card {
+            background: rgba(30, 30, 30, 0.8);
+            border: 1px solid rgba(199, 120, 221, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        .portfolio-card:hover {
+            border: 1px solid rgba(199, 120, 221, 0.3);
+        }
+        
+        .text-gray-500 {
+            color: #A0A0A0;
+        }
+        
+        .text-gray-600 {
+            color: #B0B0B0;
+        }
+        
+        .text-gray-700 {
+            color: #C0C0C0;
+        }
+        
+        .border-gray-300 {
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .bg-gray-100 {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        
+        .bg-gray-50 {
+            background-color: rgba(15, 15, 15, 0.9);
+        }
+        
+        input, textarea {
+            background-color: rgba(30, 30, 30, 0.8);
+            border-color: rgba(199, 120, 221, 0.2);
+            color: white;
+        }
+        
+        input:focus, textarea:focus {
+            border-color: rgba(199, 120, 221, 0.5);
+            box-shadow: 0 0 0 3px rgba(199, 120, 221, 0.1);
+        }
+        
+        input::placeholder, textarea::placeholder {
+            color: #888;
+        }
+        
+        .nav-blur {
+            background-color: rgba(15, 15, 15, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        
+        .gallery-card {
+            background: rgba(30, 30, 30, 0.8);
+            border: 1px solid rgba(199, 120, 221, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            border: 1px solid rgba(199, 120, 221, 0.3);
+            box-shadow: 0 20px 25px -5px rgba(199, 120, 221, 0.2), 0 10px 10px -5px rgba(199, 120, 221, 0.1);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.right-4{right:1rem}.top-4{top:1rem}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mr-3{margin-right:0.75rem}.mr-4{margin-right:1rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-56{height:14rem}.h-64{height:16rem}.h-72{height:18rem}.h-80{height:20rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-24{width:6rem}.w-72{width:18rem}.w-80{width:20rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-lg{max-width:32rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-8{border-width:8px}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-purple-500{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-blue-900\/30{background-color:rgb(30 58 138 / 0.3)}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-green-900\/30{background-color:rgb(20 83 45 / 0.3)}.bg-pink-900\/30{background-color:rgb(131 24 67 / 0.3)}.bg-purple-500{--tw-bg-opacity:1;background-color:rgb(168 85 247 / var(--tw-bg-opacity, 1))}.bg-purple-900\/30{background-color:rgb(88 28 135 / 0.3)}.bg-yellow-900\/30{background-color:rgb(113 63 18 / 0.3)}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-cover{object-fit:cover}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pt-16{padding-top:4rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-pink-400{--tw-text-opacity:1;color:rgb(244 114 182 / var(--tw-text-opacity, 1))}.text-purple-400{--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-purple-500:hover{--tw-bg-opacity:1;background-color:rgb(168 85 247 / var(--tw-bg-opacity, 1))}.hover\:bg-purple-900\/30:hover{background-color:rgb(88 28 135 / 0.3)}.hover\:text-purple-400:hover{--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-transparent:focus{border-color:transparent}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-purple-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(168 85 247 / var(--tw-ring-opacity, 1))}@media (min-width: 768px){.md\:mb-0{margin-bottom:0px}.md\:flex{display:flex}.md\:hidden{display:none}.md\:h-96{height:24rem}.md\:w-1\/2{width:50%}.md\:w-1\/3{width:33.333333%}.md\:w-2\/3{width:66.666667%}.md\:w-96{width:24rem}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:pl-12{padding-left:3rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="overflow-x-hidden">
+    <!-- Background Elements -->
+    <div class="background-element butterfly floating" style="top: 10%; left: 5%;"></div>
+    <div class="background-element flower floating-reverse" style="top: 15%; right: 8%;"></div>
+    <div class="background-element abstract-shape floating-slow" style="top: 70%; left: 3%;"></div>
+    <div class="background-element abstract-shape-2 floating" style="top: 80%; right: 5%;"></div>
+    <div class="background-element butterfly floating-reverse" style="top: 40%; left: 10%;"></div>
+    <div class="background-element flower floating" style="top: 60%; right: 10%;"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 nav-blur shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#" class="text-2xl font-bold text-gradient">French Catherine</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#home" class="text-gray-300 hover:text-purple-400 transition">Home</a>
+                <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#about" class="text-gray-300 hover:text-purple-400 transition">About</a>
+                <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#skills" class="text-gray-300 hover:text-purple-400 transition">Skills</a>
+                <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#portfolio" class="text-gray-300 hover:text-purple-400 transition">Portfolio</a>
+                <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#gallery" class="text-gray-300 hover:text-purple-400 transition">Gallery</a>
+                <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#contact" class="text-gray-300 hover:text-purple-400 transition">Contact</a>
+            </div>
+            <button class="md:hidden text-gray-300">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-16 section-bg dark-section">
+        <div class="content-wrapper container mx-auto px-6 py-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 fade-in visible">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Hi, I'm <span class="text-gradient">French Catherine</span></h1>
+                <h2 class="text-2xl md:text-3xl text-gray-300 mb-6">Creative Designer &amp; Developer</h2>
+                <p class="text-gray-400 mb-8 max-w-lg">I am a digital designer and developer passionate about building beautiful, functional experiences that forge meaningful connections between brands and their audiences. By merging a keen eye for design with robust engineering skills, I transform ideas into engaging digital realities that deliver measurable results.</p>
+                <div class="flex space-x-4">
+                    <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#portfolio" class="px-6 py-3 gradient-bg text-white rounded-full shadow-lg hover:shadow-xl transition">View My Work</a>
+                    <a href="file:///C:/Users/Lenovo/OneDrive/Documents/programming/frenchcatherine.html#contact" class="px-6 py-3 border-2 border-purple-500 text-purple-400 rounded-full hover:bg-purple-900/30 transition">Contact Me</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center fade-in visible">
+                <div class="relative w-80 h-80 md:w-96 md:h-96 rounded-full gradient-bg flex items-center justify-center floating">
+                    <!-- REPLACE WITH YOUR PROFILE IMAGE -->
+                    <div class="w-72 h-72 md:w-84 md:h-84 bg-gray-800 rounded-full overflow-hidden border-8 border-gray-800 shadow-2xl">
+                        <img src="profile.png" alt="" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 section-bg darker-section">
+        <!-- Background Elements -->
+        <div class="background-element abstract-shape floating" style="top: 15%; right: 15%;"></div>
+        <div class="background-element flower floating-reverse" style="top: 80%; left: 10%;"></div>
+        <div class="background-element butterfly floating-slow" style="top: 60%; right: 5%;"></div>
+        
+        <div class="content-wrapper container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 fade-in visible">About Me</h2>
+            <div class="w-24 h-1 gradient-bg mx-auto mb-12 rounded"></div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0 fade-in visible">
+                    <div class="rounded-2xl overflow-hidden shadow-xl">
+                        <!-- REPLACE WITH YOUR ABOUT IMAGE -->
+                        <img src="about.png" alt="" class="w-full h-80 object-cover">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12 fade-in visible">
+                    <h3 class="text-2xl font-bold mb-4">My Journey</h3>
+                    <p class="text-gray-400 mb-6">My journey started in the world of Graphic Design, where I learned the principles of visual communication. This foundation naturally sparked a passion for development, driving me to bring my designs to life with code. Now, with over three years of experience, I merge these disciplines to build digital products that are not only functional but also deeply engaging for users.</p> 
+                    <p class="text-gray-400 mb-6">I believe great design is inherently functional—it solves problems and builds connections, not just looks appealing. This philosophy is central to my work in UI/UX design and front-end development, where I create integrated, engaging experiences.</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-purple-900/30 flex items-center justify-center mr-3">
+                                <i class="fas fa-palette text-purple-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">UI/UX Design</h4>
+                                <p class="text-sm text-gray-500">2+ Years</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-pink-900/30 flex items-center justify-center mr-3">
+                                <i class="fas fa-code text-pink-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Web Development</h4>
+                                <p class="text-sm text-gray-500">2+ Years</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-blue-900/30 flex items-center justify-center mr-3">
+                                <i class="fas fa-mobile-alt text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">App Design</h4>
+                                <p class="text-sm text-gray-500">1+ Years</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-green-900/30 flex items-center justify-center mr-3">
+                                <i class="fas fa-pencil-alt text-green-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Branding</h4>
+                                <p class="text-sm text-gray-500">3+ Years</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 section-bg dark-section">
+        <!-- Background Elements -->
+        <div class="background-element butterfly floating-reverse" style="top: 10%; left: 8%;"></div>
+        <div class="background-element abstract-shape-2 floating" style="top: 15%; right: 10%;"></div>
+        <div class="background-element flower floating-slow" style="top: 80%; left: 5%;"></div>
+        <div class="background-element abstract-shape floating" style="top: 70%; right: 8%;"></div>
+        
+        <div class="content-wrapper container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 fade-in visible">My Design Skills</h2>
+            <div class="w-24 h-1 gradient-bg mx-auto mb-12 rounded"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <!-- UI/UX Design Skill -->
+                <div class="skill-box fade-in card-hover visible">
+                    <div class="skill-icon bg-purple-900/30 text-purple-400">
+                        <i class="fas fa-object-group"></i>
+                    </div>
+                    <div class="skill-percentage">95%</div>
+                    <h3 class="text-xl font-bold mb-2">UI/UX Design</h3>
+                    <p class="text-gray-400">Creating intuitive and engaging user interfaces and experiences</p>
+                </div>
+                
+                <!-- Web Design Skill -->
+                <div class="skill-box fade-in card-hover visible">
+                    <div class="skill-icon bg-blue-900/30 text-blue-400">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="skill-percentage">90%</div>
+                    <h3 class="text-xl font-bold mb-2">Web Design</h3>
+                    <p class="text-gray-400">Designing responsive and visually appealing websites</p>
+                </div>
+                
+                <!-- Brand Identity Skill -->
+                <div class="skill-box fade-in card-hover visible">
+                    <div class="skill-icon bg-pink-900/30 text-pink-400">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="skill-percentage">85%</div>
+                    <h3 class="text-xl font-bold mb-2">Brand Identity</h3>
+                    <p class="text-gray-400">Developing cohesive visual identities for brands</p>
+                </div>
+                
+                <!-- Illustration Skill -->
+                <div class="skill-box fade-in card-hover visible">
+                    <div class="skill-icon bg-yellow-900/30 text-yellow-400">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="skill-percentage">80%</div>
+                    <h3 class="text-xl font-bold mb-2">Illustration</h3>
+                    <p class="text-gray-400">Creating custom illustrations and visual elements</p>
+                </div>
+                
+                <!-- Mobile Design Skill -->
+                <div class="skill-box fade-in card-hover visible">
+                    <div class="skill-icon bg-green-900/30 text-green-400">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="skill-percentage">88%</div>
+                    <h3 class="text-xl font-bold mb-2">Mobile Design</h3>
+                    <p class="text-gray-400">Designing user-friendly mobile interfaces</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 section-bg darker-section">
+        <!-- Background Elements -->
+        <div class="background-element flower floating" style="top: 10%; right: 12%;"></div>
+        <div class="background-element abstract-shape floating-reverse" style="top: 80%; left: 8%;"></div>
+        
+        <div class="content-wrapper container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 fade-in visible">My Portfolio</h2>
+            <div class="w-24 h-1 gradient-bg mx-auto mb-12 rounded"></div>
+            <p class="text-gray-400 text-center max-w-2xl mx-auto mb-12 fade-in visible">Explore my featured projects showcasing creativity, innovation, and attention to detail across various design disciplines.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 - Video Project -->
+                <div class="rounded-2xl overflow-hidden shadow-lg card-hover fade-in portfolio-card visible flex flex-col h-full">
+                    <div class="h-64 bg-black relative overflow-hidden">
+                        <video class="w-full h-full object-cover" controls>
+                            <source src="Earthquake Safety 101.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold mb-2">EARTHQUAKE SAFETY 101</h3>
+                        <p class="text-gray-400 mb-4 flex-grow">When an earthquake strikes, remember to drop to the ground, take cover under sturdy furniture, and hold on until the shaking stops.</p>
+                        <div class="flex space-x-2 flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-purple-900/30 text-purple-400 rounded-full text-sm">Video</span>
+                            <span class="px-3 py-1 bg-pink-900/30 text-pink-400 rounded-full text-sm">Education</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 - Image Project -->
+                <div class="rounded-2xl overflow-hidden shadow-lg card-hover fade-in portfolio-card visible flex flex-col h-full">
+                    <div class="h-64 bg-gray-900 relative overflow-hidden">
+                        <img src="insert image.png" alt="Insert Image Project" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold mb-2">Visual Composition</h3>
+                        <p class="text-gray-400 mb-4 flex-grow">The photo effectively presents a variety of compositions, illustrating how changes in perspective, subject, and lighting can result in dramatically different images.</p>
+                        <div class="flex space-x-2 flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-purple-900/30 text-purple-400 rounded-full text-sm">Photography</span>
+                            <span class="px-3 py-1 bg-blue-900/30 text-blue-400 rounded-full text-sm">Art Direction</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 - Code Project -->
+                <div class="rounded-2xl overflow-hidden shadow-lg card-hover fade-in portfolio-card visible flex flex-col h-full">
+                    <div class="h-64 bg-gray-900 relative overflow-hidden">
+                        <img src="corporate website.png" alt="Task Code Project" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold mb-2">Web Development Showcase</h3>
+                        <p class="text-gray-400 mb-4 flex-grow">A snapshot of a developer writing HTML/JavaScript and immediately previewing the code's effect on a page, demonstrating real-time development workflow.</p>
+                        <div class="flex space-x-2 flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-purple-900/30 text-purple-400 rounded-full text-sm">Web Design</span>
+                            <span class="px-3 py-1 bg-green-900/30 text-green-400 rounded-full text-sm">Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 section-bg dark-section">
+        <!-- Background Elements -->
+        <div class="background-element butterfly floating-slow" style="top: 10%; left: 8%;"></div>
+        <div class="background-element flower floating" style="top: 15%; right: 12%;"></div>
+        <div class="background-element abstract-shape-2 floating-reverse" style="top: 80%; left: 5%;">
+        </div>
+        
+        <div class="content-wrapper container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 fade-in visible">Design Gallery</h2>
+            <div class="w-24 h-1 gradient-bg mx-auto mb-12 rounded"></div>
+            <p class="text-gray-400 text-center max-w-2xl mx-auto mb-12 fade-in visible">A collection of my recent design work, showcasing various projects and creative explorations across different mediums and styles.</p>
+            
+            <!-- Filter Buttons -->
+            <div class="flex justify-center mb-12 space-x-4 fade-in visible">
+                <button class="filter-btn px-4 py-2 rounded-full transition bg-gray-800 text-gray-300 border border-gray-700" data-filter="all">All</button>
+                <button class="filter-btn px-4 py-2 rounded-full transition bg-gray-800 text-gray-300 border border-gray-700" data-filter="ui-ux">UI/UX</button>
+                <button class="filter-btn px-4 py-2 rounded-full transition bg-gray-800 text-gray-300 border border-gray-700" data-filter="branding">Image</button>
+                <button class="filter-btn px-4 py-2 rounded-full transition active bg-purple-500 text-white" data-filter="illustration">Scenery</button>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery Item 1 -->
+                <div class="multimedia-item ui-ux rounded-2xl overflow-hidden shadow-lg gallery-card fade-in visible hidden flex flex-col h-full">
+                    <div class="h-64 bg-gray-900 relative overflow-hidden">
+                        <img src="gallery1.png" alt="Code Project" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-black/50 backdrop-blur-sm rounded-full w-10 h-10 flex items-center justify-center">
+                            <i class="fas fa-palette text-purple-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-lg mb-2">Code Development</h3>
+                        <p class="text-gray-400 text-sm mb-3 flex-grow">A sleek admin interface that makes e-commerce management effortless through smart data visualization and user control features.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="px-3 py-1 bg-purple-900/30 text-purple-400 rounded-full text-sm">UI/UX</span>
+                            <span class="text-gray-500 text-sm">2025</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="multimedia-item branding rounded-2xl overflow-hidden shadow-lg gallery-card fade-in visible hidden flex flex-col h-full">
+                    <div class="h-64 bg-gray-900 relative overflow-hidden">
+                        <img src="gallery2.png" alt="Beneath the Tempest" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-black/50 backdrop-blur-sm rounded-full w-10 h-10 flex items-center justify-center">
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-lg mb-2">Beneath the Tempest, Light Persists</h3>
+                        <p class="text-gray-400 text-sm mb-3 flex-grow">This image captures the essence of hope, as a brilliant, persistent light breaks through the stormy darkness, symbolizing that strength and beauty can be found even in adversity.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="px-3 py-1 bg-pink-900/30 text-pink-400 rounded-full text-sm">Image</span>
+                            <span class="text-gray-500 text-sm">2025</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="multimedia-item illustration rounded-2xl overflow-hidden shadow-lg gallery-card fade-in visible flex flex-col h-full">
+                    <div class="h-64 bg-gray-900 relative overflow-hidden">
+                        <img src="gallery3.png" alt="Riding the winds of freedom" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-black/50 backdrop-blur-sm rounded-full w-10 h-10 flex items-center justify-center">
+                            <i class="fas fa-paint-brush text-green-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-lg mb-2">Riding the Winds of Freedom</h3>
+                        <p class="text-gray-400 text-sm mb-3 flex-grow">Facing the vast sea, the winds of freedom awaken my spirit with whispers of possibility, reminding me that the true beauty of life lies in embracing the unstoppable journey into the unknown.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="px-3 py-1 bg-green-900/30 text-green-400 rounded-full text-sm">Scenery</span>
+                            <span class="text-gray-500 text-sm">2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 section-bg dark-section">
+        <!-- Background Elements -->
+        <div class="background-element butterfly floating-slow" style="top: 20%; left: 5%;"></div>
+        <div class="background-element abstract-shape-2 floating" style="top: 70%; right: 10%;"></div>
+        <div class="background-element flower floating-reverse" style="top: 80%; left: 15%;"></div>
+        
+        <div class="content-wrapper container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 fade-in visible">Get In Touch</h2>
+            <div class="w-24 h-1 gradient-bg mx-auto mb-12 rounded"></div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div class="fade-in visible">
+                        <h3 class="text-2xl font-bold mb-6">Let's work together</h3>
+                        <p class="text-gray-400 mb-8">Let's connect to discuss potential collaborations or bring your next project to life.</p>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-purple-900/30 flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-purple-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <p class="text-gray-400">caburnay.frenchcatherine@llcc.edu.ph</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-pink-900/30 flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone-alt text-pink-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Phone</h4>
+                                    <p class="text-gray-400">(+63) 998 4035 920</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-900/30 flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Location</h4>
+                                    <p class="text-gray-400">Carajay, Gun-ob Lapu-Lapu City</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex space-x-4 mt-8">
+                            <a href="#" class="w-12 h-12 rounded-full bg-purple-900/30 border border-purple-500/30 flex items-center justify-center hover:bg-purple-500 hover:border-purple-500 text-purple-400 hover:text-white transition-all duration-300">
+                                <i class="fab fa-linkedin-in text-lg"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-pink-900/30 border border-pink-500/30 flex items-center justify-center hover:bg-pink-500 hover:border-pink-500 text-pink-400 hover:text-white transition-all duration-300">
+                                <i class="fab fa-dribbble text-lg"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-blue-900/30 border border-blue-500/30 flex items-center justify-center hover:bg-blue-500 hover:border-blue-500 text-blue-400 hover:text-white transition-all duration-300">
+                                <i class="fab fa-behance text-lg"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-gray-800 border border-gray-700 flex items-center justify-center hover:bg-purple-500 hover:border-purple-500 text-gray-400 hover:text-white transition-all duration-300">
+                                <i class="fab fa-github text-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="fade-in visible">
+                        <form class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-gray-300 mb-2">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="French Catherine">
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-gray-300 mb-2">Your Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="catherine@example.com">
+                            </div>
+                            
+                            <div>
+                                <label for="subject" class="block text-gray-300 mb-2">Subject</label>
+                                <input type="text" id="subject" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Project Collaboration">
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-300 mb-2">Your Message</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Hello, I would like to..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full px-6 py-3 gradient-bg text-white rounded-lg shadow-lg hover:shadow-xl transition">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-black text-white">
+        <div class="container mx-auto px-6 text-center">
+            <p>© 2025 French Catherine. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInOnScroll = function() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            };
+            
+            // Initial check
+            fadeInOnScroll();
+            
+            // Check on scroll
+            window.addEventListener('scroll', fadeInOnScroll);
+            
+            // Gallery filtering
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.multimedia-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active', 'bg-purple-500', 'text-white'));
+                    filterButtons.forEach(btn => btn.classList.add('bg-gray-800', 'text-gray-300', 'border', 'border-gray-700'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active', 'bg-purple-500', 'text-white');
+                    this.classList.remove('bg-gray-800', 'text-gray-300', 'border', 'border-gray-700');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all') {
+                            item.classList.remove('hidden');
+                        } else if (item.classList.contains(filterValue)) {
+                            item.classList.remove('hidden');
+                        } else {
+                            item.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+</body></html>
